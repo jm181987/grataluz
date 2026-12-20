@@ -22,15 +22,15 @@ http.createServer(async(req,res)=>{
    if(url.pathname==='/api/catalog')req.query.route='catalog';
    if(url.pathname==='/api/orders')req.query.route='orders';
    req.setEncoding('utf8');
-   let input='';for await(const chunk of req){input+=chunk;if(input.length>9_000_000){res.writeHead(413);res.end('Payload demasiado grande');return}}
+   let input='';for await(const chunk of req){input+=chunk;if(input.length>9_000_000){res.writeHead(413);res.end('Dados acima do limite permitido');return}}
    if(input){try{req.body=JSON.parse(input)}catch{res.writeHead(400);res.end('JSON inválido');return}}
    return await api(req,res);
   }
   let pathname=url.pathname==='/'?'/index.html':url.pathname==='/admin'?'/admin.html':url.pathname;
   let filename=path.resolve(root,'.'+decodeURIComponent(pathname));
-  if(!filename.startsWith(root+path.sep)){res.writeHead(403);res.end('Acceso denegado');return}
+  if(!filename.startsWith(root+path.sep)){res.writeHead(403);res.end('Acesso negado');return}
   fs.stat(filename,(err,stat)=>{
-   if(err||!stat.isFile()){res.writeHead(404);res.end('No encontrado');return}
+   if(err||!stat.isFile()){res.writeHead(404);res.end('Não encontrado');return}
    res.setHeader('Content-Type',mime[path.extname(filename)]||'application/octet-stream');
    res.setHeader('X-Content-Type-Options','nosniff');
    if(pathname==='/admin.html')res.setHeader('X-Robots-Tag','noindex, nofollow');
@@ -42,5 +42,5 @@ http.createServer(async(req,res)=>{
    }
    fs.createReadStream(filename).pipe(res);
   });
- }catch(e){console.error('HTTP error',e.message);if(!res.headersSent){res.writeHead(500);res.end('Error del servidor')}}
-}).listen(port,'0.0.0.0',()=>console.log('Grata Luz disponible en el puerto '+port));
+ }catch(e){console.error('HTTP error',e.message);if(!res.headersSent){res.writeHead(500);res.end('Erro do servidor')}}
+}).listen(port,'0.0.0.0',()=>console.log('Grata Luz disponível na porta '+port));
