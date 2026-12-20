@@ -1,0 +1,418 @@
+[
+  {
+    "id": 1,
+    "cat": "calcas",
+    "nome": "Calça wide leg clara",
+    "desc": "Cintura alta e perna ampla, o jeans claro que combina com tudo.",
+    "preco": 249,
+    "img": "/assets/produto-01.jpg",
+    "tam": [
+      "36",
+      "38",
+      "40",
+      "42",
+      "44"
+    ],
+    "ativo": true,
+    "stock": {
+      "36": 0,
+      "38": 0,
+      "40": 0,
+      "42": 0,
+      "44": 0
+    }
+  },
+  {
+    "id": 2,
+    "cat": "calcas",
+    "nome": "Calça flare jeans",
+    "desc": "Modelagem que alonga a silhueta, perfeita com camisa branca.",
+    "preco": 259,
+    "img": "/assets/produto-02.jpg",
+    "tam": [
+      "36",
+      "38",
+      "40",
+      "42",
+      "44"
+    ],
+    "ativo": true,
+    "stock": {
+      "36": 0,
+      "38": 0,
+      "40": 0,
+      "42": 0,
+      "44": 0
+    }
+  },
+  {
+    "id": 3,
+    "cat": "calcas",
+    "nome": "Calça jeans escura",
+    "desc": "Lavagem escura e caimento ajustado, do dia à noite.",
+    "preco": 229,
+    "img": "/assets/produto-03.jpg",
+    "tam": [
+      "36",
+      "38",
+      "40",
+      "42",
+      "44",
+      "46"
+    ],
+    "ativo": true,
+    "stock": {
+      "36": 0,
+      "38": 0,
+      "40": 0,
+      "42": 0,
+      "44": 0,
+      "46": 0
+    }
+  },
+  {
+    "id": 4,
+    "cat": "calcas",
+    "nome": "Calça jeans estampada",
+    "desc": "Poá discreto sobre denim azul, peça cheia de personalidade.",
+    "preco": 269,
+    "img": "/assets/produto-04.jpg",
+    "tam": [
+      "36",
+      "38",
+      "40",
+      "42",
+      "44"
+    ],
+    "ativo": true,
+    "stock": {
+      "36": 0,
+      "38": 0,
+      "40": 0,
+      "42": 0,
+      "44": 0
+    }
+  },
+  {
+    "id": 5,
+    "cat": "calcas",
+    "nome": "Pantalona jeans escura",
+    "desc": "Volume e movimento em denim escuro, presença garantida.",
+    "preco": 279,
+    "img": "/assets/produto-05.jpg",
+    "tam": [
+      "36",
+      "38",
+      "40",
+      "42",
+      "44"
+    ],
+    "ativo": true,
+    "stock": {
+      "36": 0,
+      "38": 0,
+      "40": 0,
+      "42": 0,
+      "44": 0
+    }
+  },
+  {
+    "id": 6,
+    "cat": "calcas",
+    "nome": "Calça listrada clara",
+    "desc": "Listras finas e perna reta para um look leve e elegante.",
+    "preco": 239,
+    "img": "/assets/produto-06.jpg",
+    "tam": [
+      "36",
+      "38",
+      "40",
+      "42",
+      "44"
+    ],
+    "ativo": true,
+    "stock": {
+      "36": 0,
+      "38": 0,
+      "40": 0,
+      "42": 0,
+      "44": 0
+    }
+  },
+  {
+    "id": 7,
+    "cat": "conjuntos",
+    "nome": "Macacão jeans com cinto",
+    "desc": "Peça única com botões, provada e aprovada na loja.",
+    "preco": 349,
+    "img": "/assets/produto-07.jpg",
+    "tam": [
+      "P",
+      "M",
+      "G",
+      "GG"
+    ],
+    "ativo": true,
+    "stock": {
+      "P": 0,
+      "M": 0,
+      "G": 0,
+      "GG": 0
+    }
+  },
+  {
+    "id": 8,
+    "cat": "conjuntos",
+    "nome": "Macacão tomara que caia",
+    "desc": "Denim claro, cintura marcada e barra ajustada.",
+    "preco": 339,
+    "img": "/assets/produto-08.jpg",
+    "tam": [
+      "P",
+      "M",
+      "G"
+    ],
+    "ativo": true,
+    "stock": {
+      "P": 0,
+      "M": 0,
+      "G": 0
+    }
+  },
+  {
+    "id": 9,
+    "cat": "conjuntos",
+    "nome": "Conjunto total jeans claro",
+    "desc": "Camisa e calça na mesma lavagem, o clássico que nunca erra.",
+    "preco": 389,
+    "img": "/assets/produto-09.jpg",
+    "tam": [
+      "P",
+      "M",
+      "G",
+      "GG"
+    ],
+    "ativo": true,
+    "stock": {
+      "P": 0,
+      "M": 0,
+      "G": 0,
+      "GG": 0
+    }
+  },
+  {
+    "id": 10,
+    "cat": "conjuntos",
+    "nome": "Conjunto jeans escuro",
+    "desc": "Jaqueta e calça em denim escuro, conjunto completo.",
+    "preco": 379,
+    "img": "/assets/produto-10.jpg",
+    "tam": [
+      "P",
+      "M",
+      "G",
+      "GG"
+    ],
+    "ativo": true,
+    "stock": {
+      "P": 0,
+      "M": 0,
+      "G": 0,
+      "GG": 0
+    }
+  },
+  {
+    "id": 11,
+    "cat": "conjuntos",
+    "nome": "Jaqueta jeans + wide leg",
+    "desc": "Jaqueta com calça ampla na mesma família de azul.",
+    "preco": 399,
+    "img": "/assets/produto-11.jpg",
+    "tam": [
+      "P",
+      "M",
+      "G"
+    ],
+    "ativo": true,
+    "stock": {
+      "P": 0,
+      "M": 0,
+      "G": 0
+    }
+  },
+  {
+    "id": 12,
+    "cat": "conjuntos",
+    "nome": "Look total jeans",
+    "desc": "Camisa jeans e calça ajustada, direto da vitrine.",
+    "preco": 369,
+    "img": "/assets/produto-12.jpg",
+    "tam": [
+      "P",
+      "M",
+      "G",
+      "GG"
+    ],
+    "ativo": true,
+    "stock": {
+      "P": 0,
+      "M": 0,
+      "G": 0,
+      "GG": 0
+    }
+  },
+  {
+    "id": 13,
+    "cat": "saias",
+    "nome": "Saia longa jeans",
+    "desc": "Comprimento longo em denim azul, elegante com bota.",
+    "preco": 259,
+    "img": "/assets/produto-13.jpg",
+    "tam": [
+      "36",
+      "38",
+      "40",
+      "42",
+      "44"
+    ],
+    "ativo": true,
+    "stock": {
+      "36": 0,
+      "38": 0,
+      "40": 0,
+      "42": 0,
+      "44": 0
+    }
+  },
+  {
+    "id": 14,
+    "cat": "saias",
+    "nome": "Saia longa clara",
+    "desc": "Denim claro com jaqueta combinando, leveza em jeans.",
+    "preco": 269,
+    "img": "/assets/produto-14.jpg",
+    "tam": [
+      "36",
+      "38",
+      "40",
+      "42",
+      "44"
+    ],
+    "ativo": true,
+    "stock": {
+      "36": 0,
+      "38": 0,
+      "40": 0,
+      "42": 0,
+      "44": 0
+    }
+  },
+  {
+    "id": 15,
+    "cat": "saias",
+    "nome": "Vestido jeans curto",
+    "desc": "Camisa-vestido em denim escuro com cinto.",
+    "preco": 299,
+    "img": "/assets/produto-15.jpg",
+    "tam": [
+      "P",
+      "M",
+      "G"
+    ],
+    "ativo": true,
+    "stock": {
+      "P": 0,
+      "M": 0,
+      "G": 0
+    }
+  },
+  {
+    "id": 16,
+    "cat": "saias",
+    "nome": "Short jeans claro",
+    "desc": "Cintura alta e lavagem clara, o queridinho do verão.",
+    "preco": 149,
+    "img": "/assets/produto-16.jpg",
+    "tam": [
+      "36",
+      "38",
+      "40",
+      "42",
+      "44"
+    ],
+    "ativo": true,
+    "stock": {
+      "36": 0,
+      "38": 0,
+      "40": 0,
+      "42": 0,
+      "44": 0
+    }
+  },
+  {
+    "id": 17,
+    "cat": "acessorios",
+    "nome": "Bolsa preta estruturada",
+    "desc": "Detalhe dourado e alça de mão, chegou na Grata Luz.",
+    "preco": 299,
+    "img": "/assets/produto-17.jpg",
+    "tam": [
+      "Único"
+    ],
+    "ativo": true,
+    "stock": {
+      "Único": 0
+    }
+  },
+  {
+    "id": 18,
+    "cat": "acessorios",
+    "nome": "Bolsa caramelo com lenço",
+    "desc": "Tom caramelo com lenço estampado na alça.",
+    "preco": 289,
+    "img": "/assets/produto-18.jpg",
+    "tam": [
+      "Único"
+    ],
+    "ativo": true,
+    "stock": {
+      "Único": 0
+    }
+  },
+  {
+    "id": 19,
+    "cat": "acessorios",
+    "nome": "Bolsas pretas — novidades",
+    "desc": "Modelos novos em preto, consulte os disponíveis.",
+    "preco": 319,
+    "img": "/assets/produto-19.jpg",
+    "tam": [
+      "Único"
+    ],
+    "ativo": true,
+    "stock": {
+      "Único": 0
+    }
+  },
+  {
+    "id": 20,
+    "cat": "acessorios",
+    "nome": "T-shirt estampada",
+    "desc": "T-shirt branca para combinar com qualquer jeans da casa.",
+    "preco": 99,
+    "img": "/assets/produto-20.jpg",
+    "tam": [
+      "P",
+      "M",
+      "G",
+      "GG"
+    ],
+    "ativo": true,
+    "stock": {
+      "P": 0,
+      "M": 0,
+      "G": 0,
+      "GG": 0
+    }
+  }
+]

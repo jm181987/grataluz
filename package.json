@@ -1,0 +1,9 @@
+{
+  "name":"grataluz-store-admin",
+  "version":"1.0.0",
+  "private":true,
+  "type":"commonjs",
+  "scripts":{"start":"node server.js","dev":"node --watch server.js","test":"node --check server.js && node --check api/index.js && node --check public/admin.js && node scripts/check.js"},
+  "dependencies":{"pg":"^8.16.3"},
+  "engines":{"node":">=20"}
+}
