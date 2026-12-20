@@ -39,3 +39,7 @@ Se ha conservado el estilo, textos, imágenes, animaciones, catálogo inicial de
 - No se almacena la contraseña de PostgreSQL en el código ni en la imagen Docker.
 - Usa el dominio de producción bajo HTTPS. Considera rotar las credenciales de PostgreSQL suministradas en el chat.
 - El backend es necesario para que el panel guarde cambios. Para ejecución local: `npm install`, define las variables de entorno en tu terminal y ejecuta `npm start`.
+
+## Vista previa al compartir
+
+En Coolify puedes configurar `SITE_URL` con la URL pública completa de la tienda (incluido https://). Si la omites, se usan el encabezado Host y el protocolo indicado por X-Forwarded-Proto. La portada usa la foto site-02.jpg para Open Graph y X.
